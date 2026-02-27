@@ -28,7 +28,7 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
         {/* Logo / Brand Name */}
         <div className="flex items-center">
-          <img src="/assets/logos/logo.webp" alt="BTM Advogados" className="h-12 w-auto object-contain" />
+          <img src="/assets/logos/logo-btm-branco.png" alt="BTM Advogados" className="h-12 w-auto object-contain" />
         </div>
 
         {/* Desktop Nav */}

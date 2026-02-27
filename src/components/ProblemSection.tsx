@@ -13,39 +13,39 @@ const ProblemSection: React.FC = () => {
                 <span className="text-sm uppercase tracking-widest font-bold">O Problema</span>
              </div>
              <h2 className="font-serif text-4xl md:text-5xl mb-8 leading-tight">
-               ITBI calculado com valor inflado.
+               ITBI calculado com valor superestimado.
              </h2>
              <p className="text-gray-600 leading-relaxed text-lg mb-6">
                Em milhares de casos, o ITBI foi calculado com base em avaliação própria do Município, ignorando o valor real pago pelo imóvel, o que gera cobrança indevida e ilegal.
              </p>
              <div className="border-l-2 border-black pl-6 py-2 my-8">
                 <p className="italic text-xl text-black font-serif">
-                  "Na prática, a Prefeitura de Porto Alegre vem utilizando um valor de referência arbitrado, superior ao preço efetivo da compra e venda."
+                  "Na prática, as Prefeituras vêm utilizando um valor de referência arbitrado, superior ao preço efetivo da compra e venda."
                 </p>
              </div>
           </div>
 
           <div className="md:w-1/2 bg-gray-50 p-10 border border-gray-200">
-            <h3 className="font-serif text-2xl mb-6">Resultado Direto</h3>
+            <h3 className="font-serif text-2xl mb-6">Resultado direto</h3>
             <ul className="space-y-6">
               <li className="flex items-start">
                 <div className="mt-1 mr-4 w-2 h-2 bg-black rounded-full flex-shrink-0"></div>
                 <div>
-                  <strong className="block text-lg mb-1">Imposto Maior que o Devido</strong>
+                  <strong className="block text-lg mb-1">Imposto maior do que o devido</strong>
                   <p className="text-gray-500 font-light">Você paga taxas sobre um valor que não reflete a realidade do mercado.</p>
                 </div>
               </li>
               <li className="flex items-start">
                 <div className="mt-1 mr-4 w-2 h-2 bg-black rounded-full flex-shrink-0"></div>
                 <div>
-                  <strong className="block text-lg mb-1">Prejuízo Imediato</strong>
+                  <strong className="block text-lg mb-1">Prejuízo imediato ao comprador</strong>
                   <p className="text-gray-500 font-light">Dinheiro que sai do seu bolso injustamente no momento da compra.</p>
                 </div>
               </li>
               <li className="flex items-start">
                 <div className="mt-1 mr-4 w-2 h-2 bg-black rounded-full flex-shrink-0"></div>
                 <div>
-                  <strong className="block text-lg mb-1">Pagamento sem Questionamento</strong>
+                  <strong className="block text-lg mb-1">Pagamento feito sem questionamento, por falta de informação</strong>
                   <p className="text-gray-500 font-light">Muitos pagam por desconhecimento técnico ou falta de informação jurídica.</p>
                 </div>
               </li>

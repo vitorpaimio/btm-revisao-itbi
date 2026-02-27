@@ -4,22 +4,22 @@ const ProcessSection: React.FC = () => {
   const steps = [
     {
       num: "01",
-      title: "Análise Documental",
-      desc: "Análise da escritura pública e do valor efetivo da compra do imóvel."
+      title: "Análise da escritura e do valor efetivo da compra",
+      desc: "Análise da escritura e do valor efetivo da compra do imóvel."
     },
     {
       num: "02",
-      title: "Comparação de Base",
-      desc: "Comparação técnica com a base de cálculo utilizada indevidamente pela prefeitura."
+      title: "Comparação com a base utilizada no cálculo do ITBI",
+      desc: "Comparação técnica com a base de cálculo utilizada no ITBI."
     },
     {
       num: "03",
-      title: "Cálculo da Restituição",
-      desc: "Identificação exata do valor pago indevidamente a ser recuperado."
+      title: "Identificação do valor pago indevidamente",
+      desc: "Cálculo exato do valor pago a maior a ser recuperado."
     },
     {
       num: "04",
-      title: "Medida Legal",
+      title: "Propositura do pedido administrativo ou ação judicial",
       desc: "Propositura do pedido administrativo ou ingresso com ação judicial competente."
     }
   ];
@@ -29,11 +29,11 @@ const ProcessSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-gray-800 pb-8">
           <div>
-             <h2 className="font-serif text-3xl md:text-5xl mb-2">Como funciona</h2>
-             <p className="text-gray-400 font-light">A análise do seu caso passo a passo.</p>
+             <h2 className="font-serif text-3xl md:text-5xl mb-2">Como funciona a análise do seu caso</h2>
+             <p className="text-gray-400 font-light">Passo a passo, do documento à ação.</p>
           </div>
           <div className="hidden md:block text-right max-w-xs">
-            <p className="text-xs text-gray-500 uppercase tracking-widest">Sem Burocracia</p>
+            <p className="text-xs text-gray-500 uppercase tracking-widest">Sem burocracia</p>
             <p className="text-sm text-gray-300 mt-2">Você não precisa lidar com a burocracia nem discutir com o Município.</p>
           </div>
         </div>

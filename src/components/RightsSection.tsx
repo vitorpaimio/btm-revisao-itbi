@@ -8,7 +8,7 @@ const RightsSection: React.FC = () => {
         
         <div className="text-center mb-20">
           <Scale className="w-12 h-12 mx-auto mb-6 text-white opacity-80" strokeWidth={1} />
-          <h2 className="font-serif text-3xl md:text-5xl mb-4">Quem tem direito à revisão?</h2>
+          <h2 className="font-serif text-3xl md:text-5xl mb-4">Quem tem direito à revisão do ITBI?</h2>
           <div className="w-16 h-[1px] bg-white mx-auto opacity-50"></div>
         </div>
 
@@ -20,7 +20,7 @@ const RightsSection: React.FC = () => {
             <p className="text-gray-400 mb-8">Você pode ter direito à restituição se:</p>
             <ul className="space-y-6">
               {[
-                "Comprou um imóvel em Porto Alegre nos últimos 5 anos",
+                "Comprou um imóvel nos últimos 5 anos",
                 "O ITBI foi calculado com base em valor diferente do preço pago",
                 "Houve avaliação unilateral do Município",
                 "O imposto já foi pago integralmente"
@@ -47,16 +47,16 @@ const RightsSection: React.FC = () => {
              <div className="grid gap-6">
                 <div className="bg-white text-black p-8 hover:transform hover:-translate-y-1 transition-transform duration-300">
                     <DollarSign className="w-8 h-8 mb-4" strokeWidth={1} />
-                    <h4 className="font-bold text-lg mb-2">Restituição Monetária</h4>
+                    <h4 className="font-bold text-lg mb-2">Restituição do ITBI pago a maior, com correção monetária</h4>
                     <p className="text-gray-600 font-light">Devolução do valor pago a maior, devidamente corrigido pela inflação.</p>
                 </div>
                 <div className="bg-transparent border border-gray-700 p-8 hover:border-white transition-colors duration-300">
-                    <h4 className="font-bold text-lg mb-2 text-white">Valores Significativos</h4>
-                    <p className="text-gray-400 font-light">Valores que podem chegar a dezenas de milhares de reais, dependendo do imóvel.</p>
+                    <h4 className="font-bold text-lg mb-2 text-white">Valores que podem chegar a dezenas de milhares de reais</h4>
+                    <p className="text-gray-400 font-light">Dependendo do imóvel, o valor a restituir pode ser muito significativo.</p>
                 </div>
                 <div className="bg-transparent border border-gray-700 p-8 hover:border-white transition-colors duration-300">
-                    <h4 className="font-bold text-lg mb-2 text-white">Reconhecimento Formal</h4>
-                    <p className="text-gray-400 font-light">Confirmação do seu direito perante o Município, evitando problemas futuros.</p>
+                    <h4 className="font-bold text-lg mb-2 text-white">Reconhecimento formal do seu direito perante o Município</h4>
+                    <p className="text-gray-400 font-light">Confirmação do seu direito, evitando problemas futuros.</p>
                 </div>
              </div>
              <p className="mt-6 text-gray-400 text-sm italic">
