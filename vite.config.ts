@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   return {
+    // Base URL para assets (/, /favicon.png, /assets/...). Se o deploy for em subpath (ex: GitHub Pages), use base: '/nome-do-repo/'
+    base: '/',
     server: {
       port: 3000,
       host: '0.0.0.0',
