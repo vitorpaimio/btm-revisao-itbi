@@ -6,7 +6,7 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
 
         <div className="text-center md:text-left">
-          <img src="/assets/logos/logo-btm-branco.png" alt="BTM Advogados" className="h-10 mb-4 mx-auto md:mx-0" />
+          <img src="/assets/logos/logo-btm-branco.png" alt="BTM Advogados" className="h-14 mb-4 mx-auto md:mx-0" />
           <p className="text-xs text-gray-500 uppercase tracking-widest mb-2">Especialistas em Revisão de ITBI em Porto Alegre</p>
           <p className="text-sm text-gray-600 font-serif italic">Pagar imposto além do que a lei permite não é obrigação. É prejuízo.</p>
         </div>
