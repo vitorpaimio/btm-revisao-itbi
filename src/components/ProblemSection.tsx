@@ -20,7 +20,7 @@ const ProblemSection: React.FC = () => {
              </p>
              <div className="border-l-2 border-black pl-6 py-2 my-8">
                 <p className="italic text-xl text-black font-serif">
-                  "Na prática, as Prefeituras vêm utilizando um valor de referência arbitrado, superior ao preço efetivo da compra e venda."
+                  "Na prática, as Prefeituras vêm utilizando um valor de referência próprio, superior ao preço efetivo da compra e venda."
                 </p>
              </div>
           </div>
@@ -32,7 +32,7 @@ const ProblemSection: React.FC = () => {
                 <div className="mt-1 mr-4 w-2 h-2 bg-black rounded-full flex-shrink-0"></div>
                 <div>
                   <strong className="block text-lg mb-1">Imposto maior do que o devido</strong>
-                  <p className="text-gray-500 font-light">Você paga taxas sobre um valor que não reflete a realidade do mercado.</p>
+                  <p className="text-gray-500 font-light">Você paga imposto sobre um valor que não reflete a realidade do negócio.</p>
                 </div>
               </li>
               <li className="flex items-start">

@@ -12,8 +12,7 @@ const ContactSection: React.FC = () => {
           <div>
             <h3 className="text-2xl font-serif font-bold mb-1">Atenção ao prazo: 5 anos</h3>
             <p className="text-gray-600">
-              O direito à restituição do ITBI prescreve em 5 anos. <br className="hidden md:inline"/>
-              <span className="text-black font-semibold">Cada dia de espera pode significar perda definitiva do seu direito.</span>
+              O direito à restituição do ITBI prescreve em 5 anos contados a partir da data de pagamento do imposto.
             </p>
           </div>
         </div>

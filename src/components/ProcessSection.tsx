@@ -2,26 +2,10 @@ import React from 'react';
 
 const ProcessSection: React.FC = () => {
   const steps = [
-    {
-      num: "01",
-      title: "Análise da escritura e do valor efetivo da compra",
-      desc: "Análise da escritura e do valor efetivo da compra do imóvel."
-    },
-    {
-      num: "02",
-      title: "Comparação com a base utilizada no cálculo do ITBI",
-      desc: "Comparação técnica com a base de cálculo utilizada no ITBI."
-    },
-    {
-      num: "03",
-      title: "Identificação do valor pago indevidamente",
-      desc: "Cálculo exato do valor pago a maior a ser recuperado."
-    },
-    {
-      num: "04",
-      title: "Propositura do pedido administrativo ou ação judicial",
-      desc: "Propositura do pedido administrativo ou ingresso com ação judicial competente."
-    }
+    { num: "01", title: "Análise da escritura e do valor efetivo da compra" },
+    { num: "02", title: "Comparação com a base utilizada no cálculo do ITBI" },
+    { num: "03", title: "Identificação do valor pago indevidamente" },
+    { num: "04", title: "Propositura do pedido administrativo ou ação judicial" }
   ];
 
   return (
@@ -45,12 +29,9 @@ const ProcessSection: React.FC = () => {
                 {step.num}
               </div>
               <div className="relative z-10 pt-8 pl-4">
-                <h3 className="text-xl font-bold mb-4 border-l-2 border-white pl-4 py-1">
+                <h3 className="text-xl font-bold border-l-2 border-white pl-4 py-1">
                   {step.title}
                 </h3>
-                <p className="text-gray-400 font-light leading-relaxed pl-4 border-l border-gray-800 group-hover:border-gray-600 transition-colors duration-300 h-24">
-                  {step.desc}
-                </p>
               </div>
             </div>
           ))}

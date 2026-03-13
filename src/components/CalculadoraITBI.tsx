@@ -89,8 +89,11 @@ const CalculadoraITBI: React.FC = () => {
     });
   }, [valorNegocio, valorFinanciado, valorPago]);
 
+  const valorPositivo = resultado && resultado.valorReceber >= 0;
   const mensagemWhatsApp = resultado
-    ? `Olá! Utilizei a calculadora de ITBI do site. Meu possível valor a receber de restituição é *${numeroParaMoeda(resultado.valorReceber)}*. Gostaria de uma análise do meu caso.`
+    ? valorPositivo
+      ? `Olá! Utilizei a calculadora de ITBI do site. Meu possível valor a receber de restituição é *${numeroParaMoeda(resultado.valorReceber)}*. Gostaria de uma análise do meu caso.`
+      : 'Olá! Utilizei a calculadora de ITBI do site. Gostaria que analisassem meu caso com um atendente.'
     : 'Olá! Gostaria de mais informações sobre revisão de ITBI.';
 
   const urlWhatsApp = `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, '')}?text=${encodeURIComponent(mensagemWhatsApp)}`;
@@ -160,36 +163,21 @@ const CalculadoraITBI: React.FC = () => {
 
       {resultado && (
         <div ref={resultadoRef} className="mt-8 pt-8 border-t border-gray-200">
-          <h4 className="text-lg font-serif font-bold mb-6">Resultado do cálculo</h4>
-          <ul className="space-y-3 text-sm">
-            <li className="flex justify-between">
-              <span className="text-gray-600">Valor do negócio</span>
-              <span className="font-semibold">{numeroParaMoeda(resultado.valorNegocio)}</span>
-            </li>
-            <li className="flex justify-between">
-              <span className="text-gray-600">Financiado (0,5%)</span>
-              <span className="font-semibold">{numeroParaMoeda(resultado.itbiFinanciado)}</span>
-            </li>
-            <li className="flex justify-between">
-              <span className="text-gray-600">Recurso próprio (3%)</span>
-              <span className="font-semibold">{numeroParaMoeda(resultado.itbiRecursoProprio)}</span>
-            </li>
-            <li className="flex justify-between">
-              <span className="text-gray-600">ITBI correto</span>
-              <span className="font-semibold">{numeroParaMoeda(resultado.itbiCorreto)}</span>
-            </li>
-            <li className="flex justify-between">
-              <span className="text-gray-600">ITBI pago</span>
-              <span className="font-semibold">{numeroParaMoeda(resultado.valorPago)}</span>
-            </li>
-          </ul>
-          <div className="mt-6 p-4 bg-black text-white text-center">
-            <p className="text-xs uppercase tracking-wider opacity-90 mb-1">Possível valor a receber</p>
-            <p className="text-2xl md:text-3xl font-bold">{numeroParaMoeda(resultado.valorReceber)}</p>
-          </div>
-          <p className="text-xs text-gray-500 mt-4">
-            Valor financiado: alíquota 0,5%. Recurso próprio: 3%. A diferença entre o pago e o correto é o possível valor a receber.
-          </p>
+          {resultado.valorReceber >= 0 ? (
+            <>
+              <div className="p-4 bg-black text-white text-center">
+                <p className="text-xs uppercase tracking-wider opacity-90 mb-1">Possível valor a receber</p>
+                <p className="text-2xl md:text-3xl font-bold">{numeroParaMoeda(resultado.valorReceber)}</p>
+              </div>
+              <p className="text-xs text-gray-500 mt-4">
+                Valor financiado: alíquota 0,5%. Recurso próprio: 3%. A diferença entre o pago e o correto é o possível valor a receber.
+              </p>
+            </>
+          ) : (
+            <p className="text-gray-600 text-center py-2">
+              Recomendamos que você fale com nosso atendente para estudarmos melhor seu caso.
+            </p>
+          )}
 
           <a
             href={urlWhatsApp}

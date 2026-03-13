@@ -49,7 +49,7 @@ const Navbar: React.FC = () => {
                 : 'border-white hover:bg-white hover:text-black'
               }`}
           >
-            Análise Gratuita
+            Solicitar Análise
           </a>
         </div>
 

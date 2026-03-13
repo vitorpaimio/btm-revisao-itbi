@@ -12,20 +12,20 @@ interface Testimonial {
 const testimonials: Testimonial[] = [
     {
         id: 1,
-        name: "Carlos Eduardo",
-        role: "Investidor Imobiliário",
+        name: "Thiago Prado",
+        role: "Contador",
         content: "A recuperação do ITBI foi essencial para o fluxo de caixa dos meus novos investimentos. Processo transparente e ágil.",
     },
     {
         id: 2,
-        name: "Fernanda Oliveira",
-        role: "Médica",
+        name: "Priscila Rech",
+        role: "Servidora pública",
         content: "Não sabia que tinha pago valores indevidos. A equipe foi excelente em explicar e buscar meu direito.",
     },
     {
         id: 3,
-        name: "Roberto Martins",
-        role: "Empresário",
+        name: "Irineu Grandino",
+        role: "Corretor de Imóveis",
         content: "Profissionalismo ímpar. O retorno financeiro superou minhas expectativas.",
     }
 ];

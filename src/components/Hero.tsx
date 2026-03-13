@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
         <div className="w-24 h-[1px] bg-white mx-auto mb-8"></div>
 
         <p className="text-lg md:text-xl text-gray-200 mb-4 max-w-2xl mx-auto font-light leading-relaxed">
-          Você pode ter pago ITBI a mais — e a lei permite a restituição dos valores pagos nos últimos 5 anos.
+          Você pode ter pago ITBI a mais: decisão recente permite a restituição dos valores pagos nos últimos 5 anos.
         </p>
         <p className="text-base md:text-lg text-gray-300 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
           Em milhares de casos, o ITBI foi calculado com base em avaliação própria do Município, ignorando o valor real pago pelo imóvel, o que gera cobrança indevida e ilegal.
